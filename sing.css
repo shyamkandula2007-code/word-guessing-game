@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.game-box {
+    background: white;
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+    box-shadow: 0 0 10px #bfbfbf;
+}
+
+#wordDisplay {
+    font-size: 28px;
+    letter-spacing: 8px;
+}
+
+input {
+    padding: 8px;
+    margin-top: 10px;
+    width: 120px;
+}
